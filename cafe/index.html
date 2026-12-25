@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#2a1710">
+<title>Contoh website kafe</title>
+<meta property="og:title" content="Contoh website kafe">
+<meta property="og:description" content="Ketik nama kafe Anda dan coba pesan dari menunya.">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400..800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--ink:#2a1710;--sun:#f7cb45;--blue:#1f43c4;--paper:#fff;--muted:#6a5148;--line:#e6dcd4}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.5 Outfit,system-ui,-apple-system,Roboto,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul{margin:0;padding:0}
+h1,h2{font-weight:750;letter-spacing:-.025em;line-height:1.05;text-wrap:balance}
+h1{font-size:clamp(38px,7.4vw,64px);max-width:11ch}
+h2{font-size:clamp(28px,4.4vw,40px)}
+h3{font-size:19px;font-weight:650;margin:26px 0 4px}
+.in{max-width:1080px;margin-inline:auto}
+.band{padding-block:clamp(44px,7vw,76px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.try{background:var(--ink);color:#fff;padding-block:calc(14px + env(safe-area-inset-top,0px)) 16px}
+.try .in{display:grid;grid-template-columns:1fr 1fr;gap:10px 24px;align-items:center}
+label{display:grid;gap:6px;font-weight:600;font-size:16px}
+input,select{-webkit-appearance:none;appearance:none;display:block;width:100%;height:48px;margin:0;padding:0 14px;border:1px solid #8d756b;border-radius:8px;background:#fff;color:var(--ink);font:400 17px/1.2 Outfit,system-ui,-apple-system,Roboto,sans-serif}
+select{padding-right:40px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='%232a1710' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 14px center}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.try :focus-visible{outline-color:var(--sun)}
+.hero{background:var(--sun);padding-block:18px 0;overflow:hidden}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:16px}
+.bar b{font-size:19px;overflow-wrap:anywhere}
+.bar a{flex:none;display:flex;align-items:center;min-height:44px;color:inherit}
+.split{display:grid;grid-template-columns:1.15fr 1fr;gap:24px;align-items:end}
+.copy{padding-block:clamp(28px,5vw,64px) clamp(36px,7vw,88px);align-self:center}
+.copy p{max-width:36ch;margin-top:16px;font-size:19px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border:0;border-radius:8px;background:var(--blue);color:#fff;font:650 17px Outfit,system-ui,sans-serif;text-decoration:none;cursor:pointer;touch-action:manipulation}
+.btn:hover{background:#17349b}.btn:disabled{background:#8a7a73;cursor:default}
+.copy .btn{margin-top:24px}
+.hero svg{display:block;width:100%;height:auto;max-height:470px}
+.cols{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(28px,5vw,60px);align-items:start}
+.note{color:var(--muted);margin-top:8px}
+.row{display:grid;grid-template-columns:1fr auto;gap:6px 16px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.row b{font-weight:600}.row span{color:var(--muted)}
+.step{display:flex;align-items:center;gap:4px}
+.step button{width:44px;height:44px;border:1px solid #b9a59b;border-radius:8px;background:#fff;color:var(--ink);font:500 24px/1 Outfit,system-ui,sans-serif;cursor:pointer;touch-action:manipulation;padding:0}
+.step button:hover{border-color:var(--blue);color:var(--blue)}
+.step output{width:32px;text-align:center;font-weight:650;font-variant-numeric:tabular-nums}
+form{position:sticky;top:20px;background:#fdf1c9;border-radius:12px;padding:clamp(18px,3vw,26px);display:grid;gap:14px}
+form h2{font-size:28px}
+#list{list-style:none;display:grid;gap:6px}#list li{display:flex;justify-content:space-between;gap:12px}
+.sum{display:flex;justify-content:space-between;font-weight:700;font-size:20px;border-top:1px solid #d9c68a;padding-top:12px}
+#done{font-weight:600}
+.info{background:var(--blue);color:#fff}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:24px}
+.three b{display:block;font-size:19px}
+footer.band{background:var(--ink);color:#f0e4dd;padding-block:28px calc(28px + env(safe-area-inset-bottom,0px))}
+.go{display:none}
+@media(max-width:760px){
+  .split,.cols,.three{grid-template-columns:minmax(0,1fr)}
+  .split{gap:0}.copy{padding-bottom:8px}.hero svg{max-height:290px}
+  form{position:static}.three{gap:18px}
+  .go.on{display:flex;position:fixed;z-index:5;inset:auto 0 0;justify-content:space-between;align-items:center;gap:12px;background:var(--ink);color:#fff;padding:10px max(16px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));font-weight:600}
+}
+@media(max-width:460px){.try .in{grid-template-columns:minmax(0,1fr)}.copy .btn{width:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<aside class="band try" aria-label="Coba contoh"><div class="in">
+  <p>Ini contoh website. Ketik nama kafe Anda, lalu coba pesan.</p>
+  <input id="biz" maxlength="40" autocomplete="off" placeholder="Nama Kafe Anda" aria-label="Nama kafe">
+</div></aside>
+
+<header class="band hero"><div class="in">
+  <div class="bar"><b class="bn">Nama Kafe Anda</b><a href="#info">Jam buka</a></div>
+  <div class="split">
+    <div class="copy"><h1>Pesan dulu, tinggal ambil</h1><p>Pilih dari menu, kirim lewat WhatsApp, lalu datang saat pesanan siap.</p><a class="btn" href="#menu">Lihat menu</a></div>
+    <svg viewBox="0 0 460 430" aria-hidden="true">
+      <circle cx="250" cy="250" r="190" fill="#fbdc7c"/>
+      <path fill="#e2b02c" d="M60 400H430V430H60Z"/>
+      <path fill="#1f43c4" d="M262 20L286 26L250 190L228 184Z"/>
+      <clipPath id="g"><path d="M140 96H340L318 392Q316 404 304 404H176Q164 404 162 392Z"/></clipPath>
+      <g clip-path="url(#g)">
+        <path fill="#fffaf0" d="M130 90H350V410H130Z"/>
+        <path fill="#6b3a22" d="M130 140H350V240C310 262 290 226 250 246C210 266 180 230 130 252Z"/>
+        <path fill="#c58d5d" d="M130 246C180 226 210 262 250 243C290 224 310 258 350 238V316C300 338 270 300 230 322C190 342 160 312 130 326Z"/>
+        <path fill="#f3dcc0" d="M130 322C160 308 190 338 230 318C270 298 300 334 350 312V410H130Z"/>
+        <g fill="#fff" opacity=".55"><rect x="172" y="128" width="56" height="54" rx="9" transform="rotate(-12 200 155)"/><rect x="246" y="122" width="58" height="56" rx="9" transform="rotate(14 275 150)"/><rect x="210" y="180" width="50" height="50" rx="9" transform="rotate(8 235 205)"/></g>
+        <path fill="#2a1710" opacity=".12" d="M296 90H350V410H280Z"/>
+      </g>
+      <path fill="none" stroke="#2a1710" stroke-width="6" stroke-linejoin="round" d="M140 96H340L318 392Q316 404 304 404H176Q164 404 162 392Z"/>
+      <path fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" d="M164 124L176 300"/>
+      <path fill="#c97a2b" d="M322 404C318 352 356 322 398 332C436 340 452 372 444 404C424 392 410 386 384 388C358 390 340 396 322 404Z"/>
+      <path fill="none" stroke="#7d4312" stroke-width="5" stroke-linecap="round" d="M352 344Q352 368 344 392M380 332Q384 360 378 386M410 338Q418 362 412 388"/>
+    </svg>
+  </div>
+</div></header>
+
+<main class="band" id="menu"><div class="in cols">
+  <div><h2>Menu</h2><p class="note">Menu dan harga ini hanya contoh.</p><div id="items"></div></div>
+  <form id="f">
+    <h2>Pesanan</h2>
+    <p id="empty">Belum ada. Tekan + pada menu.</p>
+    <ul id="list"></ul>
+    <p class="sum"><span>Total</span><span id="total">Rp 0</span></p>
+    <label>Cara ambil <select id="how"><option value="ambil sendiri">Ambil sendiri</option><option value="minum di tempat">Minum di tempat</option></select></label>
+    <label>Jam <select id="when"><option>Secepatnya</option><option>30 menit lagi</option><option>1 jam lagi</option></select></label>
+    <button class="btn" id="send" type="submit" disabled>Kirim ke WhatsApp</button>
+    <div id="done" role="status" hidden><p>Ini contoh, jadi tidak ada pesanan yang dikirim. Di website Anda, WhatsApp kafe akan menerima:</p><p id="msg" style="font-weight:400;margin-top:8px"></p></div>
+  </form>
+</div></main>
+
+<section class="band info" id="info"><div class="in"><h2>Mampir ke kafe</h2><div class="three">
+  <p><b>Jam buka</b>Jam buka kafe Anda di sini.</p><p><b>Alamat</b>Alamat dan link Google Maps Anda di sini.</p><p><b>Kontak</b>WhatsApp dan Instagram Anda di sini.</p>
+</div></div></section>
+<footer class="band"><div class="in"><b class="bn">Nama Kafe Anda</b></div></footer>
+<div class="go" id="go"><span id="gosum"></span><a class="btn" href="#f">Lihat pesanan</a></div>
+
+<script>{
+const $=id=>document.getElementById(id);
+const M=[['Kopi',[['Es kopi susu',22000],['Americano',20000],['Cappuccino',28000]]],['Bukan kopi',[['Matcha latte',30000],['Es teh lemon',18000]]],['Makanan',[['Croissant',25000],['Nasi goreng',38000]]]];
+const all=M.flatMap(g=>g[1]),q=all.map(()=>0),rp=n=>'Rp '+n.toLocaleString('id-ID');
+let i=0;
+$('items').innerHTML=M.map(([g,xs])=>`<h3>${g}</h3>`+xs.map(([n,p])=>{const k=i++;return `<div class="row"><div><b>${n}</b><br><span>${rp(p)}</span></div><div class="step"><button type="button" data-k="${k}" data-d="-1" aria-label="Kurangi ${n}">−</button><output id="q${k}">0</output><button type="button" data-k="${k}" data-d="1" aria-label="Tambah ${n}">+</button></div></div>`}).join('')).join('');
+const name=()=>$('biz').value.trim()||'Nama Kafe Anda';
+const draw=()=>{
+  const picked=all.map((x,k)=>[x[0],x[1],q[k]]).filter(x=>x[2]),sum=picked.reduce((a,x)=>a+x[1]*x[2],0),count=picked.reduce((a,x)=>a+x[2],0);
+  document.querySelectorAll('.bn').forEach(e=>e.textContent=name());
+  q.forEach((n,k)=>$('q'+k).textContent=n);
+  $('list').innerHTML=picked.map(x=>`<li><span>${x[2]} x ${x[0]}</span><span>${rp(x[1]*x[2])}</span></li>`).join('');
+  $('empty').hidden=count>0;$('total').textContent=rp(sum);$('send').disabled=!count;
+  $('go').classList.toggle('on',count>0);$('gosum').textContent=`${count} item, ${rp(sum)}`;
+  $('msg').textContent=`Halo ${name()}, saya mau pesan ${picked.map(x=>x[2]+' '+x[0]).join(', ')}. Total ${rp(sum)}. ${$('how').value[0].toUpperCase()+$('how').value.slice(1)}, ${$('when').value.toLowerCase()}.`;
+  $('done').hidden=true;
+};
+$('items').onclick=e=>{const b=e.target.closest('button');if(b){const k=+b.dataset.k;q[k]=Math.max(0,Math.min(20,q[k]+ +b.dataset.d));draw()}};
+$('biz').oninput=draw;$('f').onchange=draw;
+$('f').onsubmit=e=>{e.preventDefault();$('done').hidden=false};
+new IntersectionObserver(([x])=>$('go').hidden=x.isIntersecting).observe($('f'));
+draw();
+}</script>
+</body>
+</html>
