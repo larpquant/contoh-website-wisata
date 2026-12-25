@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0c2a33">
+<meta property="og:title" content="Contoh website wisata">
+<meta property="og:description" content="Ketik nama usaha Anda dan lihat langsung di halamannya.">
+<title>Contoh website wisata</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap" rel="stylesheet">
+<style>
+body{margin:0}[hidden]{display:none!important}
+:root{color-scheme:light;--ink:#0c2a33;--deep:#0f3f4a;--shallow:#9fd0c8;--sky:#dff0ee;--paper:#fff;--muted:#40595f;--hull:#c23a25}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--paper);color:var(--ink);font:17px/1.5 Archivo,system-ui,-apple-system,Roboto,sans-serif;overflow-x:clip}
+h1,h2,p,dl,dd,figure{margin:0}
+h1,h2{font-stretch:110%;font-weight:750;letter-spacing:-.02em;line-height:1.06;text-wrap:balance}
+h1{font-size:clamp(34px,7vw,52px);max-width:14ch}
+h2{font-size:clamp(27px,4.4vw,38px)}
+.in{max-width:1080px;margin-inline:auto}
+.band{padding-block:clamp(44px,7vw,76px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.try{background:var(--ink);color:#fff;padding-block:calc(16px + env(safe-area-inset-top,0px)) 16px}
+.try .in{display:grid;grid-template-columns:1fr 1fr;gap:12px 24px;align-items:end}
+.try p{grid-column:1/-1;font-size:16px}
+label,legend{display:grid;gap:6px;font-weight:600;font-size:16px;padding:0}
+input,select{-webkit-appearance:none;appearance:none;display:block;width:100%;max-width:100%;height:48px;margin:0;padding:0 14px;border:1px solid #6d8784;border-radius:5px;background:#fff;color:var(--ink);font:400 17px/1.2 Archivo,system-ui,-apple-system,Roboto,sans-serif;text-align:left}
+input::-webkit-date-and-time-value{text-align:left}
+select{padding-right:40px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='%230c2a33' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 14px center}
+fieldset{border:0;margin:0;padding:0}
+.seg{display:grid;grid-template-columns:1fr 1fr;border:1px solid #89a5a3;border-radius:5px;overflow:hidden;height:48px}
+.seg button{border:0;background:none;color:#fff;font:600 16px Archivo,system-ui,sans-serif;cursor:pointer;touch-action:manipulation}
+.seg button[aria-pressed=true]{background:#fff;color:var(--ink)}
+:focus-visible{outline:3px solid #2b7a80;outline-offset:2px}
+.try :focus-visible{outline-color:#fff}
+.hero{background:var(--sky);padding-block:20px 18px}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:clamp(28px,5vw,52px)}
+.bar b{font-stretch:108%;overflow-wrap:anywhere}
+.bar a{flex:none;display:flex;align-items:center;min-height:44px;color:inherit}
+.hero p{max-width:44ch;margin-top:16px;font-size:18px;color:var(--muted)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border:0;border-radius:5px;background:var(--hull);color:#fff;font:650 17px Archivo,system-ui,sans-serif;text-decoration:none;cursor:pointer;touch-action:manipulation}
+.btn:hover{background:#a3301e}
+.hero .btn{margin-top:24px}
+.scene{background:var(--sky)}
+.scene svg{display:block;width:100%;height:clamp(230px,36vw,420px)}
+.trip{background:var(--deep);color:#fff}
+.cols{display:grid;grid-template-columns:1fr 1.25fr;gap:clamp(28px,5vw,56px);align-items:start}
+.cols>div>p{margin-top:14px;max-width:38ch}
+dl div{display:grid;grid-template-columns:7rem 1fr;gap:16px;padding:15px 0;border-top:1px solid #ffffff40}
+dl div:last-child{border-bottom:1px solid #ffffff40}
+dt{font-weight:650}dd{color:#d9e8e6}
+.pics{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:12px;margin-top:26px}
+.pics figure{min-height:220px;display:flex;align-items:flex-end;padding:16px;border-radius:5px;background:var(--shallow);font-size:16px;font-weight:600}
+.pics figure:nth-child(2){background:#5aa7a5}.pics figure:nth-child(3){background:#f0c9a4}
+.book{background:var(--shallow)}
+form{display:grid;grid-template-columns:1fr 1fr;gap:16px;background:#fff;padding:clamp(18px,3vw,26px);border-radius:8px}
+.full{grid-column:1/-1}
+.msg{background:#e3f1ea;padding:14px 16px;border-radius:5px;overflow-wrap:anywhere}
+#done{font-weight:600}
+footer{background:var(--ink);color:#d9e8e6}
+footer.band{padding-block:32px calc(32px + env(safe-area-inset-bottom,0px))}
+@media(max-width:760px){
+  .cols{grid-template-columns:minmax(0,1fr)}
+  .pics{grid-template-columns:1fr 1fr}.pics figure{min-height:140px}.pics figure:first-child{grid-column:1/-1;min-height:190px}
+}
+@media(max-width:460px){.try .in,form{grid-template-columns:minmax(0,1fr)}.hero .btn{width:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media(prefers-reduced-motion:no-preference){.bob{animation:bob 6s ease-in-out infinite}@keyframes bob{50%{transform:translateY(5px)}}}
+</style>
+</head>
+<body>
+
+<aside class="band try" aria-label="Coba contoh" lang="id"><div class="in">
+  <p>Ini contoh website. Coba ketik nama usaha Anda.</p>
+  <label>Nama usaha <input id="biz" maxlength="40" autocomplete="off" placeholder="Nama Usaha Anda"></label>
+  <fieldset><legend style="margin-bottom:6px">Jenis usaha</legend><div class="seg"><button type="button" id="m-snorkel" aria-pressed="true">Snorkeling</button><button type="button" id="m-surf" aria-pressed="false">Surfing</button></div></fieldset>
+</div></aside>
+
+<header class="band hero"><div class="in">
+  <div class="bar"><b class="bn">Nama Usaha Anda</b><a href="#book">Book</a></div>
+  <h1 id="h"></h1><p id="sub"></p>
+  <a class="btn" href="#book">Ask about your date</a>
+</div></header>
+<div class="scene">
+  <svg viewBox="0 0 1440 440" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <path fill="#bcdcd3" d="M0 118C170 92 280 88 420 104C560 118 640 70 800 78C960 86 1080 116 1440 98V170H0Z"/>
+    <path fill="#9fd0c8" d="M0 150Q90 138 180 150T360 150T540 150T720 150T900 150T1080 150T1260 150T1440 150V440H0Z"/>
+    <path fill="#5aa7a5" d="M0 226Q120 212 240 226T480 226T720 226T960 226T1200 226T1440 226V440H0Z"/>
+    <path fill="#2b7a80" d="M0 300Q120 288 240 300T480 300T720 300T960 300T1200 300T1440 300V440H0Z"/>
+    <g id="s-snorkel">
+      <g class="bob">
+        <path fill="none" stroke="#0c2a33" stroke-width="5" d="M640 122V74M760 122V74"/>
+        <path fill="#fff" stroke="#0c2a33" stroke-width="4" stroke-linejoin="round" d="M618 76L632 58H770L786 76Z"/>
+        <path fill="#c23a25" d="M528 104C566 122 600 124 700 124C800 124 838 120 884 96C868 140 838 158 806 160H604C566 158 542 136 528 104Z"/>
+        <path fill="none" stroke="#fff" stroke-width="5" d="M548 126C590 138 640 138 700 138C780 138 826 136 862 120"/>
+        <path fill="none" stroke="#0c2a33" stroke-width="5" stroke-linecap="round" d="M612 124Q596 146 590 170M796 124Q812 146 818 170"/>
+        <path stroke="#fff" stroke-width="9" stroke-linecap="round" d="M540 172H872"/>
+      </g>
+      <g transform="translate(850 290) rotate(-14)" fill="#0c2a33">
+        <path d="M0-34C18-34 26-22 40-18C78-10 112 6 142 34C104 26 74 28 48 38C30 46 14 54 0 54C-14 54-30 46-48 38C-74 28-104 26-142 34C-112 6-78-10-40-18C-26-22-18-34 0-34Z"/>
+        <path d="M-15-28C-24-40-22-52-14-56C-14-46-10-38-4-32ZM15-28C24-40 22-52 14-56C14-46 10-38 4-32Z"/>
+        <path fill="none" stroke="#0c2a33" stroke-width="4" stroke-linecap="round" d="M0 52Q6 90-4 126"/>
+      </g>
+    </g>
+    <g id="s-surf" hidden>
+      <path fill="#2b7a80" d="M330 330C470 320 540 60 780 52C900 48 962 118 930 176C908 130 850 122 812 156C756 208 850 318 1110 330Z"/>
+      <path fill="#fff" d="M780 52C900 48 962 118 930 176C926 128 880 86 800 84C720 82 660 110 610 160C650 96 710 54 780 52Z"/>
+      <g class="bob"><g transform="translate(640 236) rotate(-24)"><path fill="#c23a25" d="M-120 0C-70-24 60-24 124-4C60 20-70 20-120 0Z"/><path stroke="#fff" stroke-width="5" d="M-108 0H112"/></g></g>
+      <path fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" d="M470 300Q520 286 556 262M430 330Q520 322 570 292"/>
+    </g>
+    <path fill="#0f3f4a" d="M0 382Q120 372 240 382T480 382T720 382T960 382T1200 382T1440 382V440H0Z"/>
+  </svg>
+</div>
+
+<main>
+<section class="band trip"><div class="in cols">
+  <div><h2 id="th"></h2><p id="tp"></p></div><dl id="facts"></dl>
+</div></section>
+<section class="band"><div class="in"><h2>Photos</h2><div class="pics" id="pics" lang="id"></div></div></section>
+<section class="band book" id="book"><div class="in cols">
+  <div><h2>Ask about your date</h2><p>Choose a day and WhatsApp opens with your message ready. You pay nothing here.</p></div>
+  <form id="f">
+    <label>Date <input type="date" id="date" required></label>
+    <label>People <select id="n"></select></label>
+    <p class="msg full" id="msg" aria-live="polite"></p>
+    <button class="btn full" type="submit">Open WhatsApp</button>
+    <p class="full" id="done" role="status" lang="id" hidden>Ini contoh, jadi tidak ada pesan yang dikirim. Di website Anda, tombol ini membuka WhatsApp Anda dengan pesan di atas.</p>
+  </form>
+</div></section>
+</main>
+<footer class="band"><div class="in"><b class="bn">Nama Usaha Anda</b><p lang="id">Alamat, nomor telepon dan link Google Maps Anda di sini.</p></div></footer>
+
+<script>{
+const $=id=>document.getElementById(id);
+const M={
+ snorkel:{h:'Your own boat for the morning',sub:'Private snorkeling with a local captain. Only your group on board, so you choose the pace.',th:'What a morning looks like',tp:'The sea decides the day. Your captain picks the spots that suit the conditions.',what:'a private snorkeling trip',
+  facts:[['The boat','Private. You are not sharing with strangers.'],['The stops','Your snorkeling spots, listed here.'],['The gear','What guests get on board.'],['The price','Your price and what it includes.']],pics:['Foto kapal Anda','Foto ikan pari atau penyu','Foto tamu Anda']},
+ surf:{h:'Catch your first real wave',sub:'Surf lessons with a local coach who knows this beach. Beginners are welcome.',th:'What a lesson looks like',tp:'We check the waves first, then choose the time and spot that suit your level.',what:'a surf lesson',
+  facts:[['The coach','Your coaches and their experience.'],['The lesson','Private or group, and how long it lasts.'],['The gear','Which boards and rash guards guests get.'],['The price','Your price and what it includes.']],pics:['Foto pelajaran surfing','Foto pelatih Anda','Foto pantai']}};
+let mode='snorkel';
+const now=new Date(),p2=x=>String(x).padStart(2,'0');
+const today=`${now.getFullYear()}-${p2(now.getMonth()+1)}-${p2(now.getDate())}`;
+$('date').min=today;
+$('n').innerHTML=Array.from({length:10},(_,i)=>`<option${i===1?' selected':''}>${i+1}</option>`).join('');
+const say=()=>{
+  const name=$('biz').value.trim()||'Nama Usaha Anda',d=$('date').value,n=+$('n').value;
+  document.querySelectorAll('.bn').forEach(e=>e.textContent=name);
+  const day=d?new Date(d+'T12:00').toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'}):'(your date)';
+  $('msg').textContent=`Hi ${name}, I would like ${M[mode].what} on ${day} for ${n} ${n===1?'person':'people'}. Are you free, and what is the price?`;
+};
+const set=m=>{
+  mode=m;const c=M[m];
+  for(const [i,k] of [['h','h'],['sub','sub'],['th','th'],['tp','tp']])$(i).textContent=c[k];
+  $('facts').innerHTML=c.facts.map(([a,b])=>`<div><dt>${a}</dt><dd>${b}</dd></div>`).join('');
+  $('pics').innerHTML=c.pics.map(t=>`<figure>${t}</figure>`).join('');
+  for(const k of ['snorkel','surf']){$('m-'+k).setAttribute('aria-pressed',k===m);$('s-'+k).toggleAttribute('hidden',k!==m);$('s-'+k).style.display=k===m?'':'none'}
+  $('done').hidden=true;say();
+};
+$('m-snorkel').onclick=()=>set('snorkel');$('m-surf').onclick=()=>set('surf');
+$('biz').oninput=say;$('f').oninput=()=>{$('done').hidden=true;say()};
+$('f').onsubmit=e=>{e.preventDefault();$('done').hidden=false};
+const route=()=>{if(location.hash==='#surf')set('surf');else if(location.hash==='#snorkeling')set('snorkel')};
+addEventListener('hashchange',route);set('snorkel');route();
+}</script>
+</body>
+</html>
